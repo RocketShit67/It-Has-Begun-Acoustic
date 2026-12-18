@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/COPYRIGHT.md
+!/COLLABORATION.md
+!/LICENSE
+!/requirements.txt
+!/src/
+/src/*
+!/src/*.py
+!/projects/
+/projects/*
+!/projects/01 - It Has Begun - Mix.flp
+!/projects/03 - It Has Begun - Vocals V2.flp
+/local/

@@ -1,0 +1,6 @@
+numpy
+scipy
+soundfile
+imageio-ffmpeg
+mido
+pyloudnorm
